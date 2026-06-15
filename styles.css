@@ -1,0 +1,36 @@
+body{
+    margin: 20px;
+}
+
+.clm1{
+    width: 500px;
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid #cdb4db;
+    background-color: #2a9d8f;
+    border-radius: 35px;
+    padding:10px;
+    box-shadow: 10px 10px 10px grey;
+    margin: 50px auto;
+    border-bottom: 10px solid #264653;
+}
+
+.clm2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: #e9c46a;
+}
+
+.img{
+    width: 140px;
+}
+
+.btns button{
+    margin-right: 10px;
+    background: #f4a261;
+    transition: 0.6s;
+}
+.btns button:hover{
+    color: #f8f9fa;
+    background-color:#e76f51;
+}
